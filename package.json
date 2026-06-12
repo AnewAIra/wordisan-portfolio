@@ -1,0 +1,11 @@
+{
+  "name": "wordisan-portfolio",
+  "version": "1.0.0",
+  "description": "Brand voice & SEO copywriting portfolio for Turner Wordisan",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && npx serve public",
+    "serve": "npx serve public"
+  },
+  "license": "UNLICENSED"
+}

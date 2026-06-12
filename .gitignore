@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+.vercel
+_shot*.png
+_shot.py
+
+# Claude Code local settings
+.claude/
