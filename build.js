@@ -20,7 +20,7 @@ const SITE = {
   role: 'Brand Voice & SEO Copywriter',
   tagline: 'Content Creation That Meets Client Goals',
   email: 'arringtonturner@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/robert-arrington-451a6b94/',
+  linkedin: 'https://www.linkedin.com/in/turner-arrington-451a6b94/',
 };
 
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
